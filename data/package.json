@@ -1,0 +1,16 @@
+{
+  "build": "66sy-ad99c4",
+  "stack": [
+    "bash",
+    "java",
+    "csharp",
+    "python"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 993,
+  "rev": "77xf-0dab"
+}
