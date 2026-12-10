@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>gray-zone-warfare-menu</AssemblyName>
+  </PropertyGroup>
+</Project>
+# 8p5z-9e45

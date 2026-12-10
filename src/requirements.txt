@@ -1,0 +1,3 @@
+# runtime pins for gray-zone-warfare-menu (66sy-ad99c4)
+click>=8,<9
+# a6fx-d733
